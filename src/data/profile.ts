@@ -133,7 +133,7 @@ export const PROFILE: ProfileConfig = {
   githubHandle: '8bitAnurag',
   githubUrl: 'https://github.com/8bitAnurag',
   bannerImage: '/images/banner.jpg',
-  avatars: ['/images/avatar-1.jpg', '/images/avatar-2.jpg'],
+  avatars: ['/images/avatar-1.jpg', '/images/avatar-2.png'],
   baseViewCount: 1240,
   enableOneko: false,
 

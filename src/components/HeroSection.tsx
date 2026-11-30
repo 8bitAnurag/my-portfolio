@@ -86,7 +86,7 @@ export function HeroSection({ onOpenCommandPalette }: HeroSectionProps) {
               src={PROFILE.avatars[avatarIndex]}
               alt={`${PROFILE.fullName} avatar`}
               onClick={cycleAvatar}
-              className="h-full w-full cursor-pointer object-cover transition-transform duration-300 hover:scale-105"
+              className="h-full w-full cursor-pointer object-cover object-top transition-transform duration-300 hover:scale-105"
             />
             <div aria-hidden="true" className="crt-scanlines pointer-events-none absolute inset-0" />
             <div
