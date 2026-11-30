@@ -139,7 +139,7 @@ export const PROFILE: ProfileConfig = {
 
   aboutBullets: [
     "Hey, I'm Anurag — a Computer Science student at Technische Universität Darmstadt focused on backend engineering, event-driven microservices, and low-latency systems.",
-    "I spend most of my time in the terminal, reading docs, or sketching architectures on a whiteboard. I lean backend and systems—not because I don't like frontend, but because I enjoy making polished products actually hold up under the hood.",
+    'I enjoy building software end-to-end — from Spring Boot APIs and low-latency C++17 systems to clean React interfaces — focusing on code that stays simple, maintainable, and reliable.',
     'Currently seeking Working Student (Werkstudent) or Software Engineering Internship opportunities where I can ship clean, scalable production code.',
   ],
 
