@@ -139,8 +139,8 @@ export const PROFILE: ProfileConfig = {
 
   aboutBullets: [
     "Hey, I'm Anurag — a Computer Science student at Technische Universität Darmstadt building backend services, low-latency C++17 systems, and web applications.",
-    "I got into coding because I was curious about how software works. Building things myself felt natural right away, and there's always something new to figure out.",
-    'Currently looking for Working Student (Werkstudent) or Software Engineering Internship opportunities where I can keep learning and contribute to real production software.',
+    'I like taking things apart to see how they run, then building my own version from scratch. CS felt like the obvious path, and how fast everything moves keeps me hooked.',
+    'I spend most of my time in the terminal, the browser, or scribbling on a whiteboard. Currently looking for Working Student (Werkstudent) or Software Engineering Internship opportunities where I can build real production software.',
   ],
 
   snapshot: [
