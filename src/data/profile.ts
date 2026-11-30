@@ -138,9 +138,9 @@ export const PROFILE: ProfileConfig = {
   enableOneko: false,
 
   aboutBullets: [
-    "Hey, I'm Anurag — a Computer Science student at Technische Universität Darmstadt focused on backend engineering, event-driven microservices, and low-latency systems.",
-    'I enjoy building software end-to-end — from Spring Boot APIs and low-latency C++17 systems to clean React interfaces — focusing on code that stays simple, maintainable, and reliable.',
-    'Currently seeking Working Student (Werkstudent) or Software Engineering Internship opportunities where I can ship clean, scalable production code.',
+    "Hey, I'm Anurag — a Computer Science student at Technische Universität Darmstadt building backend services, low-latency C++17 systems, and web applications.",
+    'I got into coding simply out of curiosity about how different software actually works. Once I started building things myself, it felt completely natural — and the fact that this field never stops evolving, with always something deeper to learn, is what keeps me going.',
+    'Currently looking for Working Student (Werkstudent) or Software Engineering Internship opportunities where I can keep learning and contribute to real production software.',
   ],
 
   snapshot: [
