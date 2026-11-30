@@ -123,9 +123,9 @@ export const PROFILE: ProfileConfig = {
   fullName: 'Anurag Gautam',
   roles: [
     'CS Student @ TU Darmstadt',
+    'Software Developer',
     'Backend & Systems Developer',
-    'Java & Spring Boot Engineer',
-    'C++17 Low-Latency Builder',
+    'Enjoys building in C++',
   ],
   location: 'Darmstadt, Germany',
   timeZone: 'Europe/Berlin',
@@ -145,8 +145,8 @@ export const PROFILE: ProfileConfig = {
 
   snapshot: [
     'B.Sc. CS @ TU Darmstadt.',
-    'Java & Spring Boot Backend.',
-    'C++17 Low-Latency Systems.',
+    'Enjoys building in C++.',
+    'Backend & Web Development.',
     'Obsessed with clean code.',
   ],
 
