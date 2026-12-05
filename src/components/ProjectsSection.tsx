@@ -87,10 +87,16 @@ export function ProjectsSection() {
                         )}
                       </div>
 
-                      {project.featured && (
-                        <span className="font-mono-tech rounded border border-amber-500/30 bg-amber-400/10 px-2 py-0.5 text-[9px] font-bold tracking-wider text-amber-500 uppercase backdrop-blur-md">
-                          Featured
+                      {project.personalFavourite ? (
+                        <span className="font-mono-tech rounded border border-rose-500/40 bg-rose-500/20 px-2 py-0.5 text-[9px] font-bold tracking-wider text-rose-300 uppercase backdrop-blur-md">
+                          ★ Personal Favourite
                         </span>
+                      ) : (
+                        project.featured && (
+                          <span className="font-mono-tech rounded border border-amber-500/30 bg-amber-400/10 px-2 py-0.5 text-[9px] font-bold tracking-wider text-amber-500 uppercase backdrop-blur-md">
+                            Featured
+                          </span>
+                        )
                       )}
                     </div>
 

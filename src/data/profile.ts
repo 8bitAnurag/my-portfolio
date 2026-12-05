@@ -25,6 +25,7 @@ export interface ProjectItem {
   year: string;
   status: 'LIVE' | 'IN PROGRESS' | 'ARCHIVED';
   featured?: boolean;
+  personalFavourite?: boolean;
   categories: ProjectCategory[];
   summary: string;
   engineeringTagline: string;
@@ -180,6 +181,25 @@ export const PROFILE: ProfileConfig = {
 
   projects: [
     {
+      id: 'anime-suika',
+      title: 'Anime Suika Game',
+      year: '2026',
+      status: 'LIVE',
+      personalFavourite: true,
+      categories: ['Systems'],
+      summary:
+        'Native C++20 2D physics orb-merging game compiled to WebAssembly with Emscripten and raylib, featuring 10 power-tiered anime characters from Gojo to Zeno.',
+      engineeringTagline: 'Custom sub-stepped 2D circle physics compiled from C++20 to 60 FPS WebAssembly.',
+      engineeringDetails:
+        'Built from scratch in modern C++20 using RAII texture/audio lifetimes, 6x sub-stepped circle collision resolution with mass-weighted impulses and rotational friction, mark-and-sweep tier merging via std::erase_if, and dual CMake native desktop + 2x HiDPI Emscripten WebGL builds.',
+      techStack: ['C++20', 'WebAssembly', 'raylib', 'Emscripten', 'CMake'],
+      liveUrl: 'https://anime-suika-game.vercel.app/',
+      githubUrl: 'https://github.com/8bitAnurag/anime-suika-game',
+      previewTheme: 'amber',
+      previewCode: 'stepPhysics(orbs, dt, kFloorY);',
+      previewImage: '/images/projects/anime-suika.jpg',
+    },
+    {
       id: 'order-pipeline',
       title: 'Low-Latency Order Pipeline',
       year: '2026',
@@ -286,8 +306,8 @@ export const PROFILE: ProfileConfig = {
     summary:
       'Building backend microservices, event-driven architectures, and C++17 systems projects alongside Computer Science coursework in Germany.',
     stats: [
-      { value: '4+', label: 'Core Projects', href: '#projects' },
-      { value: '3', label: 'Live Apps', href: '#projects' },
+      { value: '5+', label: 'Core Projects', href: '#projects' },
+      { value: '4', label: 'Live Apps', href: '#projects' },
       { value: '18+', label: 'Tech & Tools', href: '#techstack' },
       { value: 'C2 / B2', label: 'EN / DE Fluency', href: '#techstack' },
     ],
