@@ -88,11 +88,6 @@ export function HeroSection({ onOpenCommandPalette }: HeroSectionProps) {
               onClick={cycleAvatar}
               className="h-full w-full cursor-pointer object-cover object-top transition-transform duration-300 hover:scale-105"
             />
-            <div aria-hidden="true" className="crt-scanlines pointer-events-none absolute inset-0" />
-            <div
-              aria-hidden="true"
-              className="animate-scanbar pointer-events-none absolute right-0 left-0 h-3 bg-white/10 blur-[1px]"
-            />
             <button
               type="button"
               onClick={cycleAvatar}

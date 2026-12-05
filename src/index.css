@@ -180,30 +180,6 @@ html.light {
   );
 }
 
-/* Subtle CRT scanline texture over the profile avatar */
-.crt-scanlines {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0) 0px,
-    rgba(0, 0, 0, 0) 2px,
-    rgba(0, 0, 0, 0.22) 3px,
-    rgba(0, 0, 0, 0.22) 4px
-  );
-}
-
-@keyframes scanbar {
-  0% {
-    transform: translateY(-100%);
-  }
-  100% {
-    transform: translateY(420%);
-  }
-}
-
-.animate-scanbar {
-  animation: scanbar 4.2s linear infinite;
-}
-
 @keyframes blink-cursor {
   0%,
   49% {
